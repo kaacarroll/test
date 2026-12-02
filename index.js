@@ -1,1 +1,2 @@
-return Math.random();
+const hello = "Hello";
+return Math.random() + " " + hello;
